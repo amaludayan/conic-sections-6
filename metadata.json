@@ -1,0 +1,6 @@
+{
+  "name": "Conic Sections 3D Workshop",
+  "description": "Interactive 3D cardboard model and fabrication blueprint of conic sections for a 100 cm diameter, 100 cm height cone with adjustable board thickness and complete cutting dimensions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
